@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 本仓库已合并到 mono 仓库 [lvgj-stack/stander-forward](https://github.com/lvgj-stack/stander-forward) 的 [`web/`](https://github.com/lvgj-stack/stander-forward/tree/main/web) 目录（提交历史已保留），这里不再维护。
+
 # Stander Web
 
 为 [naive-admin-go](https://github.com/lvgj-stack/naive-admin-go) + [stander-forward](https://github.com/lvgj-stack/stander-forward) 重新编写的转发控制台前端。
